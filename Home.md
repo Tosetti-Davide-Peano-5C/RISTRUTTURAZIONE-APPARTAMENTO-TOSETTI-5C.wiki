@@ -36,6 +36,7 @@ architetto e azienda edile non in sintonia su qualche aspetto del progetto;
 il lavoro effettuato non soddisfa le nostre attese.
 
 ## Piano logico temporale
+![](https://github.com/Tosetti-Davide-Peano-5C/RISTRUTTURAZIONE-APPARTAMENTO-TOSETTI-5C/blob/master/Software%20Development.png)
 
 ## Costi 
 I costi sono stati analizzati prima dii cominciare il tutto a seconda della personale disponibilità economica.
