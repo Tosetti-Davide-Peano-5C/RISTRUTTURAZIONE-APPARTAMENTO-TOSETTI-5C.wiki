@@ -25,6 +25,7 @@ Imprevisti durante i lavori che potrebbero far lievitare i costi e/o il tempo a 
 
 ## Piano logico temporale
 
+![](https://github.com/Tosetti-Davide-Peano-5C/RISTRUTTURAZIONE-APPARTAMENTO-TOSETTI-5C/blob/master/Software%20Development.png)
 
 ## Costi
 I costi sono stati analizzati prima dii cominciare il tutto a seconda della personale disponibilità economica. Nell’analisi iniziale viene istanziato un budget da spendere, considerando anche però la necessità di investire altri soldi a causa di imprevisti lungo il percorso dei lavori.
