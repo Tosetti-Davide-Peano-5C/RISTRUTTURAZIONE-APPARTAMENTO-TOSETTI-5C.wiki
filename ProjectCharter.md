@@ -59,12 +59,12 @@ Precisamente si trova in via Servais, angolo piazza Campanella e confina a sud c
 Confrontandomi e cercando informazioni in giro sono riuscito farmi una stima totale del costo della mia ristrutturazione.
 Inizialmente viene istanziato un budget da spendere, considerando anche però la necessità di investire altri soldi a causa di imprevisti lungo il percorso dei lavori.
 
-1. circa 1500 euro per la stesura completa del progetto 
-2. circa 25000 euro il preventivo della compagnia edile alla quale mi sono rivolto, per la ristrutturazione 
-3. circa 5000 euro per la cucina con isola
-4. circa 2000 euro per la modernizzazione delle due stanze da letto
-5. circa 2000 euro per tubature e bagno
-6. circa 1500 euro per l'acquisto di elettrodomestici vari 
+1. circa 1'500 euro per la stesura completa del progetto 
+2. circa 25'000 euro il preventivo della compagnia edile alla quale mi sono rivolto, per la ristrutturazione 
+3. circa 5'000 euro per la cucina con isola
+4. circa 2'000 euro per la modernizzazione delle due stanze da letto
+5. circa 2'000 euro per tubature e bagno
+6. circa 1'500 euro per l'acquisto di elettrodomestici vari 
 
 
 
