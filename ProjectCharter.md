@@ -34,7 +34,7 @@ Lo spazio non è tantissimo ma vorrei che al suo interno si sviluppasse un open-
 2. Me medesimo : Project Manager;
 3. Pippo Baudo : architetto
 4. Immobile S.R.L : Azienda edile
-5. Contribuenti : Me medesimo, prestito bancario;
+5. Contribuenti : Me medesimo, prestito bancario, famiglia
 
 ## Ambito del progetto
 
