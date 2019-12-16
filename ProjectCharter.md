@@ -45,21 +45,48 @@ Precisamente si trova in via Servais, angolo piazza Campanella e confina a sud c
 
 
 
-Analisi rischi
-Imprevisti durante i lavori che potrebbero far lievitare i costi e/o il tempo a disposizione per i lavori; imprevisti dovuti ai permessi non in regola che sono stati ottenuti in precedenza; architetto e azienda edile non in sintonia su qualche aspetto del progetto; il lavoro effettuato non soddisfa le nostre attese.
+## Analisi rischi
+* Imprevisti durante i lavori che potrebbero far lievitare i costi e/o il tempo a disposizione per i lavori;
+* Imprevisti dovuti ai permessi non in regola che sono stati ottenuti in precedenza;
+* Architetto e azienda edile non in sintonia su qualche aspetto del progetto;
+* Il lavoro effettuato non soddisfa le mie attese.************
 
 ## Piano logico temporale
 
 ![](https://github.com/Tosetti-Davide-Peano-5C/RISTRUTTURAZIONE-APPARTAMENTO-TOSETTI-5C/blob/master/Software%20Development.png)
 
 ## Costi
-I costi sono stati analizzati prima dii cominciare il tutto a seconda della personale disponibilità economica. Nell’analisi iniziale viene istanziato un budget da spendere, considerando anche però la necessità di investire altri soldi a causa di imprevisti lungo il percorso dei lavori.
+Confrontandomi e cercando informazioni in giro sono riuscito farmi una stima totale del costo della mia ristrutturazione.
+Inizialmente viene istanziato un budget da spendere, considerando anche però la necessità di investire altri soldi a causa di imprevisti lungo il percorso dei lavori.
+
+1. circa 1500 euro per la stesura completa del progetto 
+2. circa 25000 euro il preventivo della compagnia edile alla quale mi sono rivolto, per la ristrutturazione 
+3. circa 5000 euro per la cucina con isola
+4. circa 2000 euro per la modernizzazione delle due stanze da letto
+5. circa 2000 euro per tubature e bagno
+6. circa 1500 euro per l'acquisto di elettrodomestici vari 
+
+
 
 ## Avanzamento lavori
-Proposta di progetto;
-Richiesta dei fondi necessari e quindi dei conseguenti finanziamenti;
-Richiesta e ottenimento dei permessi da parte di chi di dovere;
-Presa visione di tutto ciò che occorre per arredare e sistemare la casa;
-Inizio dei lavori;
-Finire di compiere lavori essenziali e di primo utilizzo all’interno della casa (impianti vari);
-Essere certi del compimento dei lavori.
+* Proposte del progetto dall'architetto;
+* Scelta del progetto;
+* richiesta fondi e permessi;
+* Inizio lavori;
+* Scelta forniture;
+* Completamento modernizzazione appartamento;
+* Completamento impianto elettrico
+* Completamento tubature;
+* Installazione cucina
+* Completamento bagno;
+* Completamento colore pareti;
+* Installazione accessori;
+* Fine lavori.
+
+
+
+
+
+
+
+
