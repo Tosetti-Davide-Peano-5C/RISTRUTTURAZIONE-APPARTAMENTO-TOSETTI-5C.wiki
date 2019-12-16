@@ -52,7 +52,7 @@ Precisamente si trova in via Servais, angolo piazza Campanella e confina a sud c
 * Imprevisti durante i lavori che potrebbero far lievitare i costi e/o il tempo a disposizione per i lavori;
 * Imprevisti dovuti ai permessi non in regola che sono stati ottenuti in precedenza;
 * Architetto e azienda edile non in sintonia su qualche aspetto del progetto;
-* Il lavoro effettuato non soddisfa le mie attese.************
+* Il lavoro effettuato non soddisfa le mie attese.
 
 ## Piano logico temporale
 
