@@ -1,25 +1,48 @@
 ## Breve descrizione dell’idea
-Ristrutturare un appartamento che ho trovato a buon prezzo. È un ottimo appartamento, strutturato su un piano con un totale di 150 mq ma il lavori da effettuare sono parecchi. Inizialmente avevo pensato di realizzare una piantina del locale così da capire quante stanze avrei potuto posizionare, quanti bagni ed organizzare al meglio lo spazio effettivo. Dovrà essere un appartamento essenziale ma allo stesso tempo in grado di regalarmi ampi momenti di confort.
+
+Dopo essermi laureato ho deciso di andare a vivere da solo, così da avere la possibilità di gestirmi meglio i miei spazi e i miei orari, ora che frequento l'università e lavoro.
+
+Con l'aiuto dei miei genitori sono riuscito a trovare questo appartamento in zona Parella a Torino.
+
+L'appartamento si trovo all'interno di uno stabile molto bello ma ormai datato, di conseguenza all'interno l'appartamento presenta numerosi lavori da svolgere.
+
+Lo spazio non è tantissimo ma vorrei che al suo interno si sviluppasse un open-space tra cucina e salotto, mentre  per quanto riguarda le stanze, la mia sarà la più grande ed una invece più piccolina sarà adibita ad ospitare eventuali ospiti.
+
+
 
 ## Benefici attesi della sua realizzazione
-Mi sono appena diplomato e subito dopo ho deciso di trasferirmi in questa nuova città per studiare e per fare esperienza anche in ambito lavorativo. Sono riuscito a trovare un lavoretto ben pagato che mi permette di iniziare questo progetto per andare a vivere da solo, in una casa tutta mia. Gli obiettivi sono molteplici poiché la grandezza dell’appartamento è importante ma ho già un idea di come realizzarlo
+
+* Ambienti aperti e spaziosi 
+* Ambienti luminosi
+* Modernizzazione degli ambienti
+* Spazio per ogni cosa
+* Salotto con grande divano
+* Cucina con isola
+* Letto matrimoniale nella stanza padronale
 
 ## Obiettivi del progetto
-Un appartamento di dimensioni adeguate per uno studente universitario appena trasferitosi in una nuova città; due camere da letto, quella principale più grande rispetto a quella secondaria; una spaziosa cucina dotata di isola al centro di essa; un bagno dotato di vasca idromassaggio e doccia; balcone spazioso con possibilità di poterci mettere anche sedie e tavoli e vista mozzafiato.
+*    Open-space - unione cucina+salotto
+*    2 Camere da letto comode e spaziose
+*    1 bagno con vasca ed elettrodomestici
+*    1 Armadio grande per contenere i miei vestiti
+*    1 televisore da 55' pollici 
+*    1 sgabuzzino con spazio disponibile per cabina armadio
+
 
 ## Attori principali e loro ruolo
-Me medesimo : committente;
-Me medesimo : Project Manager;
-Pippo Baudo : architetto
-Immobile S.R.L : Azienda edile
-Contribuenti : Me medesimo, prestito bancario;
-Ambito del progetto
-work package
-elenco dei macro prodotti da realizzare
-caratteristiche
-esclusioni
-presupposti
-variazione presupposti
+1. Me medesimo : committente;
+2. Me medesimo : Project Manager;
+3. Pippo Baudo : architetto
+4. Immobile S.R.L : Azienda edile
+5. Contribuenti : Me medesimo, prestito bancario;
+
+## Ambito del progetto
+
+l'appartamento è situato in zona Parella a Torino.
+Precisamente si trova in via Servais, angolo piazza Campanella e confina a sud con corso Appio Claudio.
+
+
+
 Analisi rischi
 Imprevisti durante i lavori che potrebbero far lievitare i costi e/o il tempo a disposizione per i lavori; imprevisti dovuti ai permessi non in regola che sono stati ottenuti in precedenza; architetto e azienda edile non in sintonia su qualche aspetto del progetto; il lavoro effettuato non soddisfa le nostre attese.
 
