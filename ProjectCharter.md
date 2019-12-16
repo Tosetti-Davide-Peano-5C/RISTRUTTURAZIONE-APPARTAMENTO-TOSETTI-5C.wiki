@@ -41,6 +41,8 @@ Lo spazio non è tantissimo ma vorrei che al suo interno si sviluppasse un open-
 l'appartamento è situato in zona Parella a Torino.
 Precisamente si trova in via Servais, angolo piazza Campanella e confina a sud con corso Appio Claudio.
 
+![](https://github.com/Tosetti-Davide-Peano-5C/RISTRUTTURAZIONE-APPARTAMENTO-TOSETTI-5C/blob/master/Cattura.PNG)
+
 
 
 Analisi rischi
