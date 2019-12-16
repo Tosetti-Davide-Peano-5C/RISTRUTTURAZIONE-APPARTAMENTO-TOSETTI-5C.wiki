@@ -1,4 +1,7 @@
+# RISTRUTTURAZIONE APPARTAMENTO
+
 ## Breve descrizione dell’idea
+
 
 Dopo essermi laureato ho deciso di andare a vivere da solo, così da avere la possibilità di gestirmi meglio i miei spazi e i miei orari, ora che frequento l'università e lavoro.
 
